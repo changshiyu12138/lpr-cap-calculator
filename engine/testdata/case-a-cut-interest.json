@@ -1,0 +1,12 @@
+{
+  "case_id": "case-a-cut-interest",
+  "contract_date": "2023-05-10",
+  "principal": 1000000,
+  "disbursed_date": "2023-05-10",
+  "disbursed_amount": 900000,
+  "due_date": "2024-05-09",
+  "rate_clause": { "type": "annual", "value": 0.24 },
+  "fees": [{ "name": "服务费", "amount": 50000, "at": "upfront" }],
+  "penalty_clause": { "type": "daily_bp", "value": 5 },
+  "repayments": [{ "date": "2023-11-10", "amount": 200000 }]
+}
