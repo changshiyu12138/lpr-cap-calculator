@@ -1,0 +1,19 @@
+{
+  "case_id": "case-01-realistic",
+  "note": "与 samples/case-01-contract.md 完全对应的机器可读版本。用于验证 AutoClaw 人工审查结论与引擎自动核算是否一致。",
+  "contract_date": "2023-05-17",
+  "principal": 10000000,
+  "disbursed_date": "2023-05-17",
+  "disbursed_amount": 9000000,
+  "due_date": "2024-05-16",
+  "rate_clause": { "type": "annual", "value": 0.15 },
+  "fees": [
+    { "name": "财务顾问费（放款时直接扣除）", "amount": 1000000, "at": "upfront" },
+    { "name": "项目管理费（签约时支付）", "amount": 300000, "at": "upfront" }
+  ],
+  "penalty_clause": { "type": "daily_bp", "value": 5 },
+  "extra_penalty": { "type": "pct_of_principal", "value": 0.20, "trigger_days_overdue": 30 },
+  "collection_fee_per_day": 500,
+  "compound_interest": true,
+  "repayments": []
+}
