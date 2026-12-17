@@ -1,0 +1,14 @@
+{
+  "case_id": "case-e-boundary-exact",
+  "note": "边界：年利率恰好等于合同成立时一年期LPR的4倍（3.65%×4=14.6%），应判未超限。",
+  "contract_date": "2023-05-17",
+  "principal": 1000000,
+  "disbursed_date": "2023-05-17",
+  "disbursed_amount": 1000000,
+  "due_date": "2024-05-16",
+  "as_of_date": "2024-05-16",
+  "rate_clause": { "type": "annual", "value": 0.146 },
+  "fees": [],
+  "penalty_clause": { "type": "daily_bp", "value": 0 },
+  "repayments": []
+}
