@@ -1,0 +1,13 @@
+{
+  "case_id": "case-c-compound",
+  "contract_date": "2021-06-01",
+  "principal": 300000,
+  "disbursed_date": "2021-06-01",
+  "disbursed_amount": 300000,
+  "due_date": "2022-06-01",
+  "rate_clause": { "type": "monthly_fen", "value": 1.5 },
+  "fees": [],
+  "penalty_clause": { "type": "pct_of_unpaid", "value": 0 },
+  "compounding": { "enabled": true, "period": "monthly" },
+  "repayments": []
+}
