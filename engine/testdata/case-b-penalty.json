@@ -1,0 +1,13 @@
+{
+  "case_id": "case-b-penalty",
+  "contract_date": "2022-03-15",
+  "principal": 500000,
+  "disbursed_date": "2022-03-15",
+  "disbursed_amount": 500000,
+  "due_date": "2022-09-15",
+  "as_of_date": "2023-03-15",
+  "rate_clause": { "type": "annual", "value": 0.18 },
+  "fees": [],
+  "penalty_clause": { "type": "daily_bp", "value": 5 },
+  "repayments": []
+}
