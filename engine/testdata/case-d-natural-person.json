@@ -1,0 +1,14 @@
+{
+  "case_id": "case-d-natural-person",
+  "note": "自然人之间借款，未约定利息（rate_clause 为空）：法院不支持借期内利息，仅可能支持逾期利息。",
+  "contract_date": "2023-05-17",
+  "principal": 100000,
+  "disbursed_date": "2023-05-17",
+  "disbursed_amount": 100000,
+  "due_date": "2024-05-16",
+  "as_of_date": "2024-05-16",
+  "rate_clause": {},
+  "fees": [],
+  "penalty_clause": { "type": "daily_bp", "value": 0 },
+  "repayments": []
+}
